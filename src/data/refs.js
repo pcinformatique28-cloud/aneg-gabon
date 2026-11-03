@@ -8,7 +8,7 @@ export const PROVINCES = [
 ]
 
 export const FAMILLES = [
-  'Catholique', 'Protestante', 'Évangélique', 'Pentecôtiste', 'Charismatique',
+  'Évangélique', 'Pentecôtiste', 'Charismatique',
   'Baptiste', 'Adventiste', 'Orthodoxe', 'Néo-apostolique', 'Église indépendante', 'Autre',
 ]
 
