@@ -428,3 +428,11 @@ h1.h1:has(+ .map-actions){text-align:center}
 .fh-modal h2{margin:0 28px 10px 0;font-size:1.2rem;color:#003087}
 .fh-modal ul{margin:0;padding-left:20px;line-height:1.5}
 .fh-close{position:absolute;top:8px;right:10px;border:0;background:none;font-size:1.8rem;line-height:1;cursor:pointer;color:#555}
+
+/* == PATCH-AFFICHAGE v1 == */
+:root{--sat:env(safe-area-inset-top,0px)}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html .topbar{border-top:var(--sat) solid var(--bleu)}
+html .drawer::before{content:"";flex:none;display:block;height:var(--sat)}
+@supports (-webkit-touch-callout:none){input,select,textarea{font-size:max(16px,1em)}}
+
